@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+// GitHub Pages serves this page for any missing URL, at any depth (e.g. /old/blog/post).
+// A <base> tag keeps links and images pointing at the site root, both on the
+// test address (karaleigh.github.io/karaleighskrip.com/) and on the custom domain.
+(function () {
+  var root = /\.github\.io$/.test(location.hostname) ? '/' + location.pathname.split('/')[1] + '/' : '/';
+  document.write('<base href="' + root + '">');
+})();
+</script>
+<title>Page not found — Kara Skrip</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&amp;family=Caveat+Brush&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&amp;family=Josefin+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{--gutter:32px;--vy:1}
+@media (max-width:600px){:root{--gutter:20px;--vy:.65}}
+body{margin:0;background:#FBF8F7}
+a{color:#1F5673}a:hover{color:#163F55}
+.wash{position:relative;background:linear-gradient(100deg,#F4E7EA 0%,#E4D8DF 30%,#B9BCC9 55%,#6F8FA6 78%,#2B607E 100%)}
+.wash::before{content:"";position:absolute;inset:0;background:url(assets/texture-wash.jpg) center/cover no-repeat;mix-blend-mode:multiply;opacity:.35;pointer-events:none}
+.nav-burger{display:none}
+.nav-drawer{display:none}
+@media (max-width:760px){.nav-links{display:none !important}.nav-burger{display:inline-flex !important}.nav-drawer{display:flex !important}.nav-right{gap:10px !important}.nav-cta{display:none !important}}
+.navlink{color:#1E2A36;text-decoration:none}
+.navlink:hover{color:#1F5673;text-decoration:underline}
+.nav-drawer[hidden]{display:none !important}
+.page{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+.cta-home:hover{background:#E9A93A !important}
+@media (max-width:600px){.cta-home{font-size:17px !important;padding:16px 26px !important}}
+</style>
+</head>
+<body>
+<div class="page" style="font-family: 'DM Sans', system-ui, sans-serif; color: #1E2A36; font-size: 18px; line-height: 1.6; overflow-x: hidden">
+
+<header class="wash" style="flex: 1; display: flex; flex-direction: column">
+<nav aria-label="Primary" style="position: relative; width: 100%; max-width: 1240px; margin: 0 auto; padding: 24px var(--gutter); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="index.html" style="text-decoration: none; color: #1E2A36; display: flex; align-items: baseline; gap: 10px">
+<span style="font-family: 'Caveat Brush', cursive; font-size: 34px; line-height: 1">Kara</span>
+<span style="font-family: 'Caveat Brush', cursive; font-size: 34px; line-height: 1">Skrip</span>
+</a>
+<div class="nav-right" style="display: flex; align-items: center; gap: 28px; font-size: 16px; font-weight: 500">
+<div class="nav-links" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px">
+<a class="navlink" href="index.html">Home</a>
+<a class="navlink" href="work-experience.html">Work experience</a>
+<a class="navlink" href="https://www.linkedin.com/in/karaskrip">LinkedIn</a>
+</div>
+<a class="nav-cta" href="mailto:karaskrip@gmail.com?subject=I%20need%20a%20kickass%20Chief%20of%20Staff" style="background: #1E2A36; color: #FFFFFF; text-decoration: none; padding: 12px 22px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Let's talk</a>
+<button id="nav-burger" class="nav-burger" type="button" aria-label="Open menu" aria-expanded="false" style="width: 44px; height: 44px; padding: 0; border-radius: 999px; border: 1.5px solid #1E2A36; background: rgba(255,255,255,0.7); color: #1E2A36; align-items: center; justify-content: center; cursor: pointer">
+<svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+<svg class="icon-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+</button>
+</div>
+
+<div id="nav-drawer" class="nav-drawer" hidden style="width: 100%; flex-direction: column; background: #FFFFFF; border-radius: 20px; padding: 6px 18px; box-shadow: 0 16px 40px rgba(30,42,54,0.18)">
+<a class="navlink" href="index.html" style="padding: 14px 4px; border-bottom: 1px solid #EEE6EA; font-size: 18px; font-weight: 600">Home</a>
+<a class="navlink" href="work-experience.html" style="padding: 14px 4px; border-bottom: 1px solid #EEE6EA; font-size: 18px; font-weight: 600">Work experience</a>
+<a class="navlink" href="https://www.linkedin.com/in/karaskrip" style="padding: 14px 4px; border-bottom: 1px solid #EEE6EA; font-size: 18px; font-weight: 600">LinkedIn</a>
+<a href="mailto:karaskrip@gmail.com?subject=I%20need%20a%20kickass%20Chief%20of%20Staff" style="margin: 14px 0 12px; background: #1E2A36; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 17px; padding: 14px 22px; border-radius: 999px; min-height: 48px; box-sizing: border-box; display: flex; align-items: center; justify-content: center">Let's talk</a>
+</div>
+</nav>
+
+<main style="position: relative; flex: 1; width: 100%; max-width: 1240px; margin: 0 auto; padding: calc(72px * var(--vy)) var(--gutter) calc(120px * var(--vy)); box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center">
+<p style="margin: 0 0 20px; font-family: 'Josefin Sans', sans-serif; font-size: 15px; letter-spacing: 0.3em; font-weight: 600">ERROR 404</p>
+<h1 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(44px, 7vw, 96px); line-height: 1; letter-spacing: -0.02em">Ope! This page<br><span style="font-family: 'Caveat Brush', cursive; font-weight: 400; font-size: 1.12em; color: #1E2A36; background: #7CC4B8; padding: 0 18px 6px; border-radius: 12px; letter-spacing: 0; display: inline-block; transform: rotate(-3deg); margin-top: 18px">got lost.</span></h1>
+<p style="margin: 36px 0 0; font-size: 21px; line-height: 1.55; max-width: 620px; text-wrap: balance">The page you are looking for doesn't exist or has been moved.</p>
+<div style="margin-top: 40px; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px">
+<a class="cta-home" href="index.html" style="background: #F2B84B; color: #1E2A36; text-decoration: none; font-weight: 700; font-size: 19px; padding: 18px 34px; border-radius: 999px; min-height: 56px; box-sizing: border-box; display: inline-flex; align-items: center; white-space: nowrap">Take me home, country roads</a>
+</div>
+</main>
+</header>
+
+<footer style="background: #1E2A36; color: #C9C3D1">
+<div style="max-width: 1240px; margin: 0 auto; padding: 28px var(--gutter); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 15px">
+<span><span style="font-family: 'Caveat Brush', cursive; font-size: 24px; color: #FFFFFF">Kara</span> <span style="font-family: 'Caveat Brush', cursive; font-size: 24px; color: #FFFFFF">Skrip</span> · Fractional Chief of Staff for female founders</span>
+<span style="display: flex; flex-wrap: wrap; gap: 24px"><a href="https://www.linkedin.com/in/karaskrip" style="color: #E9DDE3">LinkedIn</a></span>
+</div>
+</footer>
+
+</div>
+<script>
+(function () {
+  var btn = document.getElementById('nav-burger');
+  var drawer = document.getElementById('nav-drawer');
+  if (!btn || !drawer) return;
+  var openIcon = btn.querySelector('.icon-open');
+  var closeIcon = btn.querySelector('.icon-close');
+  function setOpen(open) {
+    drawer.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    openIcon.style.display = open ? 'none' : '';
+    closeIcon.style.display = open ? '' : 'none';
+  }
+  btn.addEventListener('click', function () { setOpen(drawer.hidden); });
+  drawer.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
+  setOpen(false);
+})();
+</script>
+</body>
+</html>
