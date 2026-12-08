@@ -29,6 +29,7 @@ details[open] .plus::before{content:"\2212";font-size:22px}
 @media (max-width:600px){.grid-4{grid-template-columns:minmax(0,1fr) !important}}
 .cq{container-type:inline-size}
 @container (max-width:540px){.grid-3{grid-template-columns:minmax(0,1fr) !important}}
+.img-col.stacked{justify-content:flex-start !important}
 .nav-burger{display:none}
 .nav-drawer{display:none}
 @media (max-width:760px){.nav-links{display:none !important}.nav-burger{display:inline-flex !important}.nav-drawer{display:flex !important}.nav-right{gap:10px !important}.nav-cta{display:none !important}}
@@ -84,7 +85,7 @@ details[open] .plus::before{content:"\2212";font-size:22px}
 <a href="#path" style="background: rgba(255,255,255,0.7); color: #1E2A36; text-decoration: none; font-weight: 700; padding: 16px 28px; border-radius: 999px; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center; border: 1.5px solid #1E2A36">See how I got here</a>
 </div>
 </div>
-<div style="flex: 1 1 380px; min-width: 0; display: flex; justify-content: center; position: relative">
+<div class="img-col" style="flex: 1 1 380px; min-width: 0; display: flex; justify-content: center; position: relative">
 <div style="position: relative; width: 100%; max-width: 440px">
 <img src="assets/kara-laughing-laptop.jpg" alt="Kara Skrip laughing, sitting cross-legged on a metal stool with a silver laptop, wearing an Old Girls Club tee and a colorful knotted necklace" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 22%; border-radius: 220px 220px 28px 28px; display: block; border: 6px solid #FBF8F7; box-shadow: 0 24px 60px rgba(30,42,54,0.25)">
 <div class="hero-sticker" style="position: absolute; left: -28px; bottom: 56px; background: #FBF8F7; padding: 12px 20px; border-radius: 16px; transform: rotate(-6deg); box-shadow: 0 10px 24px rgba(30,42,54,0.18)">
@@ -301,7 +302,7 @@ Within our organization at ModCloth she was able to make a real and noticeable d
 <li style="background: #FFFFFF; border-radius: 999px; padding: 10px 20px; font-weight: 700; font-size: 16px">Relator</li>
 </ul>
 </div>
-<div style="flex: 1 1 340px; min-width: 0; display: flex; justify-content: center">
+<div class="img-col" style="flex: 1 1 340px; min-width: 0; display: flex; justify-content: center">
 <div style="position: relative; width: 100%; max-width: 480px">
 <img src="assets/kara-and-luna.jpg" alt="Kara Skrip smiling in an Old Girls Club cap, kneeling next to her yellow dog Luna in a sunny backyard with fall leaves" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center; border-radius: 28px; border: 6px solid #FBF8F7; display: block">
 <div style="position: absolute; right: -10px; bottom: 22px; background: #7CC4B8; padding: 8px 18px 10px; border-radius: 14px; transform: rotate(-6deg); box-shadow: 0 10px 24px rgba(30,42,54,0.18)">
@@ -345,16 +346,16 @@ Within our organization at ModCloth she was able to make a real and noticeable d
 <a href="https://www.linkedin.com/in/karaskrip" style="background: #F2B84B; color: #1E2A36; text-decoration: none; font-weight: 700; font-size: 19px; padding: 18px 34px; border-radius: 999px; min-height: 56px; box-sizing: border-box; display: inline-flex; align-items: center">Connect on LinkedIn</a>
 </div>
 </div>
-<div style="flex: 1 1 320px; min-width: 0; display: flex; justify-content: center">
+<div class="img-col" style="flex: 1 1 320px; min-width: 0; display: flex; justify-content: center">
 <img src="assets/kara-smiling-laptop.jpg" alt="Kara Skrip smiling warmly with a laptop on her lap, sitting cross-legged on a stool in front of a white brick wall" style="width: 100%; max-width: 360px; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 20%; border-radius: 28px 180px 28px 28px; display: block">
 </div>
 </div>
 </section>
 
 <footer style="background: #1E2A36; color: #C9C3D1">
-<div style="max-width: 1240px; margin: 0 auto; padding: 28px var(--gutter); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 15px">
+<div style="max-width: 1240px; margin: 0 auto; padding: 28px var(--gutter); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; font-size: 15px">
 <span><span style="font-family: 'Caveat Brush', cursive; font-size: 24px; color: #FFFFFF">Kara</span> <span style="font-family: 'Caveat Brush', cursive; font-size: 24px; color: #FFFFFF">Skrip</span> · Fractional Chief of Staff for female founders</span>
-<span style="display: flex; flex-wrap: wrap; gap: 24px"><a href="https://www.linkedin.com/in/karaskrip" style="color: #E9DDE3">LinkedIn</a></span>
+<span style="display: flex; flex-wrap: wrap; gap: 24px"><a href="work-experience.html" style="color: #E9DDE3">Work history</a><a href="https://www.linkedin.com/in/karaskrip" style="color: #E9DDE3">LinkedIn</a></span>
 </div>
 </footer>
 
@@ -376,6 +377,21 @@ Within our organization at ModCloth she was able to make a real and noticeable d
   btn.addEventListener('click', function () { setOpen(drawer.hidden); });
   drawer.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
   setOpen(false);
+})();
+</script>
+<script>
+// When an image column wraps below its text, left-align the image so it lines up with the text above.
+(function () {
+  var cols = document.querySelectorAll('.img-col');
+  function update() {
+    cols.forEach(function (c) {
+      var prev = c.previousElementSibling;
+      c.classList.toggle('stacked', !!prev && c.getBoundingClientRect().left < prev.getBoundingClientRect().right);
+    });
+  }
+  update();
+  window.addEventListener('resize', update);
+  window.addEventListener('load', update);
 })();
 </script>
 </body>
