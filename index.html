@@ -27,8 +27,10 @@ details[open] .plus::before{content:"\2212";font-size:22px}
 @media (max-width:760px){.help-tags{gap:7px !important}.help-tags li{font-size:14px !important;padding:6px 12px !important}}
 @media (max-width:1100px){.grid-4{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
 @media (max-width:600px){.grid-4{grid-template-columns:minmax(0,1fr) !important}}
-.cq{container-type:inline-size}
-@container (max-width:540px){.grid-3{grid-template-columns:minmax(0,1fr) !important}}
+/* Stat cards: headline shrinks with the card so it stays on one line; one card per row below 1000px */
+.stat-h{font-size:clamp(20px,calc((min(100vw,1240px) - 272px) * .031),30px) !important}
+@media (max-width:1000px){.stats-row{grid-template-columns:minmax(0,1fr) !important}.stat-h{font-size:28px !important}}
+@media (max-width:420px){.stat-h{font-size:clamp(20px,calc((100vw - 96px) * .092),28px) !important}}
 .img-col.stacked{justify-content:flex-start !important}
 .nav-burger{display:none}
 .nav-drawer{display:none}
@@ -87,7 +89,7 @@ details[open] .plus::before{content:"\2212";font-size:22px}
 </div>
 <div class="img-col" style="flex: 1 1 380px; min-width: 0; display: flex; justify-content: center; position: relative">
 <div style="position: relative; width: 100%; max-width: 440px">
-<img src="assets/kara-laughing-laptop.jpg" alt="Kara Skrip laughing, sitting cross-legged on a metal stool with a silver laptop, wearing an Old Girls Club tee and a colorful knotted necklace" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 22%; border-radius: 220px 220px 28px 28px; display: block; border: 6px solid #FBF8F7; box-shadow: 0 24px 60px rgba(30,42,54,0.25)">
+<img src="assets/kara-laughing-laptop.jpg" alt="Kara Skrip, Fractional Chief of Staff for female founders, laughing with her laptop in front of a white brick wall" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 22%; border-radius: 220px 220px 28px 28px; display: block; border: 6px solid #FBF8F7; box-shadow: 0 24px 60px rgba(30,42,54,0.25)">
 <div class="hero-sticker" style="position: absolute; left: -28px; bottom: 56px; background: #FBF8F7; padding: 12px 20px; border-radius: 16px; transform: rotate(-6deg); box-shadow: 0 10px 24px rgba(30,42,54,0.18)">
 <span style="font-family: 'Caveat Brush', cursive; font-size: 26px; color: #1E2A36; line-height: 1">yes, this is my work face</span>
 </div>
@@ -114,14 +116,14 @@ details[open] .plus::before{content:"\2212";font-size:22px}
 </section>
 
 <!-- ABOUT -->
-<section id="about" style="max-width: 1240px; margin: 0 auto; padding: calc(120px * var(--vy)) var(--gutter); display: flex; flex-wrap: wrap; gap: 72px; align-items: center">
+<section id="about" style="max-width: 1240px; margin: 0 auto; padding: calc(120px * var(--vy)) var(--gutter); display: flex; flex-wrap: wrap; gap: 64px 72px; align-items: center">
 <div style="flex: 1 1 380px; min-width: 0; max-width: 460px; position: relative">
-<img src="assets/kara-chin-in-hands.jpg" alt="Kara Skrip resting her chin on her hands with a playful, thoughtful expression, wearing a denim jacket, with colorful blurred lights behind her" style="width: 100%; max-width: 460px; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 30%; border-radius: 28px; display: block">
+<img src="assets/kara-chin-in-hands.jpg" alt="Kara Skrip resting her chin in her hands with a playful, thoughtful look, wearing a denim jacket" style="width: 100%; max-width: 460px; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 30%; border-radius: 28px; display: block">
 <div aria-hidden="true" style="position: absolute; right: -12px; top: -22px; width: 92px; height: 92px; border-radius: 50%; background: #7CC4B8; display: flex; align-items: center; justify-content: center; transform: rotate(10deg)">
 <span style="font-family: 'Caveat Brush', cursive; font-size: 22px; line-height: 1; text-align: center; color: #1E2A36">Hi,<br>friend!</span>
 </div>
 </div>
-<div class="cq" style="flex: 1 1 520px; min-width: 0">
+<div style="flex: 1 1 520px; min-width: 0">
 <p style="margin: 0 0 16px; font-family: 'Josefin Sans', sans-serif; font-size: 14px; letter-spacing: 0.3em; font-weight: 600; color: #1F5673">HOW I HELP</p>
 <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(36px, 4vw, 52px); line-height: 1.05; letter-spacing: -0.015em">Feeling like what got you here won't get you where you want to go?</h2>
 <p style="margin: 28px 0 0">You're not alone, and I can help. I come in with fresh eyes and pitch in where you need me, so your business can grow the way you want it to.</p>
@@ -136,19 +138,19 @@ details[open] .plus::before{content:"\2212";font-size:22px}
 <li style="background: #1E2A36; color: #FFFFFF; border-radius: 999px; padding: 8px 18px; font-weight: 700; font-size: 16px">Whatever else it takes</li>
 </ul>
 <p style="margin: 28px 0 0">I'm also <strong>your partner as CEO</strong>. Leading from the top can be lonely, and sometimes you just need someone to bounce ideas off of. I'm in your corner, supporting you in every way I can.</p>
-<div class="grid-3" style="margin-top: 44px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px">
-<div style="background: #E3ECF3; border-radius: 20px; padding: 22px 20px">
-<div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 44px; line-height: 1; color: #1F5673">3X</div>
-<div style="margin-top: 8px; font-size: 15px; line-height: 1.4">Founding team member</div>
 </div>
-<div style="background: #E3ECF3; border-radius: 20px; padding: 22px 20px">
-<div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 44px; line-height: 1; color: #1F5673">0→1</div>
-<div style="margin-top: 8px; font-size: 15px; line-height: 1.4">Startup builder, many times over</div>
+<div class="stats-row" style="flex: 1 1 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px">
+<div style="background: #E3ECF3; border-radius: 20px; padding: 28px 28px">
+<div class="stat-h" style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 30px; line-height: 1.1; color: #1F5673">3X founding member</div>
+<div style="margin-top: 10px; font-size: 15px; line-height: 1.4">On the founding team at Mina, The Product Consult and The PMX Group</div>
 </div>
-<div style="background: #E3ECF3; border-radius: 20px; padding: 22px 20px">
-<div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 44px; line-height: 1; color: #1F5673">F100</div>
-<div style="margin-top: 8px; font-size: 15px; line-height: 1.4">Clients and in-house roles</div>
+<div style="background: #E3ECF3; border-radius: 20px; padding: 28px 28px">
+<div class="stat-h" style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 30px; line-height: 1.1; color: #1F5673">Scrappy to sold</div>
+<div style="margin-top: 10px; font-size: 15px; line-height: 1.4">Led product at ModCloth through its Walmart acquisition</div>
 </div>
+<div style="background: #E3ECF3; border-radius: 20px; padding: 28px 28px">
+<div class="stat-h" style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 30px; line-height: 1.1; color: #1F5673">15+ years</div>
+<div style="margin-top: 10px; font-size: 15px; line-height: 1.4">Helping leaders and their teams grow</div>
 </div>
 </div>
 </section>
@@ -304,7 +306,7 @@ Within our organization at ModCloth she was able to make a real and noticeable d
 </div>
 <div class="img-col" style="flex: 1 1 340px; min-width: 0; display: flex; justify-content: center">
 <div style="position: relative; width: 100%; max-width: 480px">
-<img src="assets/kara-and-luna.jpg" alt="Kara Skrip smiling in an Old Girls Club cap, kneeling next to her yellow dog Luna in a sunny backyard with fall leaves" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center; border-radius: 28px; border: 6px solid #FBF8F7; display: block">
+<img src="assets/kara-and-luna.jpg" alt="Kara Skrip in an Old Girls Club cap smiling beside her yellow Lab, Luna, in a sunny Colorado backyard" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center; border-radius: 28px; border: 6px solid #FBF8F7; display: block">
 <div style="position: absolute; right: -10px; bottom: 22px; background: #7CC4B8; padding: 8px 18px 10px; border-radius: 14px; transform: rotate(-6deg); box-shadow: 0 10px 24px rgba(30,42,54,0.18)">
 <span style="font-family: 'Caveat Brush', cursive; font-size: 26px; line-height: 1; color: #1E2A36">Me &amp; Luna</span>
 </div>
@@ -351,7 +353,7 @@ Within our organization at ModCloth she was able to make a real and noticeable d
 </div>
 </div>
 <div class="img-col" style="flex: 1 1 320px; min-width: 0; display: flex; justify-content: center">
-<img src="assets/kara-smiling-laptop.jpg" alt="Kara Skrip smiling warmly with a laptop on her lap, sitting cross-legged on a stool in front of a white brick wall" style="width: 100%; max-width: 360px; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 20%; border-radius: 28px 180px 28px 28px; display: block">
+<img src="assets/kara-smiling-laptop.jpg" alt="Kara Skrip, Chief of Staff to female founder-CEOs, smiling cross-legged on a stool with her laptop" style="width: 100%; max-width: 360px; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 20%; border-radius: 28px 180px 28px 28px; display: block">
 </div>
 </div>
 </section>
@@ -359,7 +361,7 @@ Within our organization at ModCloth she was able to make a real and noticeable d
 <footer style="background: #1E2A36; color: #C9C3D1">
 <div style="max-width: 1240px; margin: 0 auto; padding: 28px var(--gutter); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; font-size: 15px">
 <span><span style="font-family: 'Caveat Brush', cursive; font-size: 24px; color: #FFFFFF">Kara</span> <span style="font-family: 'Caveat Brush', cursive; font-size: 24px; color: #FFFFFF">Skrip</span> · Fractional Chief of Staff for female founders</span>
-<span style="display: flex; flex-wrap: wrap; gap: 24px"><a href="work-experience.html" style="color: #E9DDE3">Work history</a><a href="https://www.linkedin.com/in/karaskrip" style="color: #E9DDE3">LinkedIn</a></span>
+<span style="display: flex; flex-wrap: wrap; gap: 24px"><a href="work-experience.html" style="color: #E9DDE3">See my work history</a><a href="https://www.linkedin.com/in/karaskrip" style="color: #E9DDE3">Connect with me on LinkedIn</a></span>
 </div>
 </footer>
 
